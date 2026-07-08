@@ -1,0 +1,19 @@
+﻿[08.07.2026 09:54:25] | KATMAN: SORGULAMA | KULLANICI ID: 2 | DETAY: ID: 19 olan anketin sonuç analizlerini inceledi. Uygulanan Filtreler -> Başlangıç: Yok, Bitiş: Yok, Çapraz Şık ID: Yok
+[08.07.2026 09:54:25] | KATMAN: SİSTEM HATASI | KULLANICI ID: 2 | DETAY: Sonuç hesaplanırken hata meydana geldi: LINQ to Entities does not recognize the method 'Int32 ToInt32(System.String)' method, and this method cannot be translated into a store expression.
+[08.07.2026 09:54:59] | KATMAN: SORGULAMA | KULLANICI ID: 2 | DETAY: ID: 18 olan anketin sonuç analizlerini inceledi. Uygulanan Filtreler -> Başlangıç: Yok, Bitiş: Yok, Çapraz Şık ID: Yok
+[08.07.2026 09:55:00] | KATMAN: SİSTEM HATASI | KULLANICI ID: 2 | DETAY: Sonuç hesaplanırken hata meydana geldi: LINQ to Entities does not recognize the method 'Int32 ToInt32(System.String)' method, and this method cannot be translated into a store expression.
+[08.07.2026 09:55:23] | KATMAN: HATA | KULLANICI ID: admin | DETAY: Anket oluşturulamadı. 'Çalışma konusunda istekli mi?' sorusunda yetersiz benzersiz şık var.
+[08.07.2026 09:55:51] | KATMAN: BAŞARILI | KULLANICI ID: admin | DETAY: ID: 20 olan 'Sa yazılım staj değerlendirme anketi' başlıklı yeni bir anket sisteme eklendi.
+[08.07.2026 09:56:43] | KATMAN: SORGULAMA | KULLANICI ID: 2 | DETAY: ID: 20 olan anketin sonuç analizlerini inceledi. Uygulanan Filtreler -> Başlangıç: Yok, Bitiş: Yok, Çapraz Şık ID: Yok
+[08.07.2026 09:56:43] | KATMAN: SİSTEM HATASI | KULLANICI ID: 2 | DETAY: Sonuç hesaplanırken hata meydana geldi: LINQ to Entities does not recognize the method 'Int32 ToInt32(System.String)' method, and this method cannot be translated into a store expression.
+[08.07.2026 10:01:18] | KATMAN: SORGULAMA | KULLANICI ID: 2 | DETAY: ID: 20 olan anketin sonuç analizlerini inceledi. Uygulanan Filtreler -> Başlangıç: Yok, Bitiş: Yok, Çapraz Şık ID: Yok
+[08.07.2026 12:29:26] | KATMAN: BAŞARILI | KULLANICI ID: 6 | DETAY: ID: 21 olan 'Yazılım Geliştirici Tercihleri' başlıklı yeni bir anket sisteme eklendi.
+[08.07.2026 13:34:41] | KATMAN: BAŞARILI | KULLANICI ID: 6 | DETAY: ID: 22 olan 'Yazılım Geliştirici Tercihleri' başlıklı yeni bir anket sisteme eklendi.
+[08.07.2026 13:36:17] | KATMAN: BAŞARILI | KULLANICI ID: 6 | DETAY: ID: 23 olan 'Yazılım Geliştirici Tercihleri' başlıklı yeni bir anket sisteme eklendi.
+[08.07.2026 13:38:14] | KATMAN: SORGULAMA | KULLANICI ID: 2 | DETAY: ID: 20 olan anketin sonuç analizlerini inceledi. Uygulanan Filtreler -> Başlangıç: Yok, Bitiş: Yok, Çapraz Şık ID: Yok
+[08.07.2026 13:39:03] | KATMAN: SORGULAMA | KULLANICI ID: 2 | DETAY: ID: 23 olan anketin sonuç analizlerini inceledi. Uygulanan Filtreler -> Başlangıç: Yok, Bitiş: Yok, Çapraz Şık ID: Yok
+[08.07.2026 13:40:48] | KATMAN: OY KULLANILDI | KULLANICI ID: 5 | DETAY: ID: 23 olan ankete başarıyla oylarını gönderdi.
+[08.07.2026 13:41:28] | KATMAN: SORGULAMA | KULLANICI ID: 5 | DETAY: ID: 23 olan anketin sonuç analizlerini inceledi. Uygulanan Filtreler -> Başlangıç: Yok, Bitiş: Yok, Çapraz Şık ID: Yok
+[08.07.2026 13:43:47] | KATMAN: OY KULLANILDI | KULLANICI ID: 1 | DETAY: ID: 23 olan ankete başarıyla oylarını gönderdi.
+[08.07.2026 13:43:59] | KATMAN: SORGULAMA | KULLANICI ID: 5 | DETAY: ID: 23 olan anketin sonuç analizlerini inceledi. Uygulanan Filtreler -> Başlangıç: Yok, Bitiş: Yok, Çapraz Şık ID: Yok
+[08.07.2026 13:46:42] | KATMAN: SORGULAMA | KULLANICI ID: 5 | DETAY: ID: 19 olan anketin sonuç analizlerini inceledi. Uygulanan Filtreler -> Başlangıç: Yok, Bitiş: Yok, Çapraz Şık ID: 252
